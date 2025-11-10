@@ -1,0 +1,57 @@
+[
+  {
+    "lote_id": 9,
+    "usuario": "cliente1",
+    "when": "2025-11-06T16:33:41.359962Z"
+  },
+  {
+    "lote_id": 10,
+    "usuario": "cliente1",
+    "when": "2025-11-06T16:35:00.759203Z"
+  },
+  {
+    "lote_id": 11,
+    "usuario": "cliente1",
+    "when": "2025-11-06T16:35:09.870171Z"
+  },
+  {
+    "lote_id": 12,
+    "usuario": "cliente1",
+    "when": "2025-11-06T16:35:12.342952Z"
+  },
+  {
+    "lote_id": 14,
+    "usuario": "cliente1",
+    "when": "2025-11-06T17:26:30.102828Z"
+  },
+  {
+    "lote_id": 13,
+    "usuario": "cliente1",
+    "when": "2025-11-07T17:16:37.922654Z"
+  },
+  {
+    "lote_id": 6,
+    "usuario": "cliente1",
+    "when": "2025-11-07T17:16:40.839907Z"
+  },
+  {
+    "lote_id": 4,
+    "usuario": "cliente1",
+    "when": "2025-11-07T17:34:26.057084Z"
+  },
+  {
+    "lote_id": 5,
+    "usuario": "cliente1",
+    "when": "2025-11-07T21:55:51.837785Z"
+  },
+  {
+    "lote_id": 2,
+    "usuario": "cliente1",
+    "when": "2025-11-07T21:55:56.599521Z"
+  },
+  {
+    "lote_id": 1,
+    "usuario": "cliente1",
+    "when": "2025-11-07T21:56:05.219830Z"
+  }
+]

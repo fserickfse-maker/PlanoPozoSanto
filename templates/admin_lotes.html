@@ -1,0 +1,50 @@
+
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin CRUD - Lotes</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+</head><body>
+<nav class="navbar"><div class="container-fluid"><a class="navbar-brand text-white" href="/admin">Admin - Lotes</a><div class="text-white"><a class="link-light" href="/logout">Salir</a></div></div></nav>
+<div class="container py-3">
+  <h4>CRUD de Lotes</h4>
+  <button id="btnNew" class="btn btn-success mb-2">Crear Lote</button>
+  <table class="table table-striped" id="lotesTable">
+    <thead><tr><th>ID</th><th>Nombre</th><th>Estado</th><th>Altura</th><th>Acciones</th></tr></thead>
+    <tbody>
+    {% for l in lotes %}
+      <tr data-id="{{ l['id'] }}"><td>{{ l['id'] }}</td><td>{{ l['nombre'] }}</td><td>{{ l['estado'] }}</td><td>{{ l['altura'] }}</td>
+      <td>
+        <button class="btn btn-sm btn-primary editBtn">Editar</button>
+        <button class="btn btn-sm btn-danger delBtn">Eliminar</button>
+        {% if l['estado'] == 'reservado' %}<button class="btn btn-sm btn-warning liberarBtn">Liberar</button>{% endif %}
+      </td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+
+  <h4 class="mt-4">Reservas</h4>
+  <table class="table table-bordered" id="reservasTable">
+    <thead><tr><th>Lote ID</th><th>Usuario</th><th>Fecha</th></tr></thead>
+    <tbody>
+    {% for r in reservas %}
+      <tr><td>{{ r['lote_id'] }}</td><td>{{ r['usuario'] }}</td><td>{{ r['when'] }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<!-- Modals -->
+<div class="modal" tabindex="-1" id="editModal"><div class="modal-dialog"><div class="modal-content">
+  <div class="modal-header"><h5 class="modal-title">Editar Lote</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+  <div class="modal-body">
+    <input id="editId" type="hidden"><div class="mb-2"><input id="editNombre" class="form-control" placeholder="Nombre"></div>
+    <div class="mb-2"><input id="editAltura" class="form-control" placeholder="Altura"></div>
+    <div class="mb-2"><input id="editColor" class="form-control" placeholder="#RRGGBB"></div>
+    <div class="mb-2"><textarea id="editCoords" class="form-control" placeholder="Coordenadas JSON"></textarea></div>
+  </div>
+  <div class="modal-footer"><button id="saveEdit" class="btn btn-primary">Guardar</button></div>
+</div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/static/js/admin_crud.js"></script>
+</body></html>

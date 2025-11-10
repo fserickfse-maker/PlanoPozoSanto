@@ -1,0 +1,12 @@
+[
+  {
+    "username": "admin",
+    "password": "$2b$12$h4b8OAh4YDQ6WoYk/ij9MOTJ4gbGy0ODB3GvOYj99mN6.3nPeOV7S",
+    "rol": "admin"
+  },
+  {
+    "username": "cliente1",
+    "password": "$2b$12$yS5o56CJ1x1mzkvw5V3o7udCihSMAMnwCJqtWT7Mb/ncrthThNUsO",
+    "rol": "cliente"
+  }
+]

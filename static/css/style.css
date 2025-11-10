@@ -1,0 +1,9 @@
+
+body{margin:0;font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif;background:#f6f8fb}
+.navbar{background:#0b5ed7;color:#fff;padding:10px 16px;position:fixed;top:0;left:0;right:0;z-index:2000}
+.container-fluid{padding-top:56px}
+a.link-light{color:rgba(255,255,255,0.9)}
+.btn{border-radius:8px}
+#map{margin-top:56px}
+/* tilt effect */
+.tilt-on { transform: perspective(800px) rotateX(55deg) translateY(-60px); transition: transform 0.6s ease; transform-origin: center top; }
